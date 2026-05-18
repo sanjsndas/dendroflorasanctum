@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>About Us | Dendro Flora Sanctum - Golden Garden Heritage</title>
+    <meta name="description" content="Learn about Dendro Flora Sanctum's mission, master gardeners, sustainable philosophy, and our deep connection to yellow-themed horticulture.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fffef7;
+            color: #3e3a2b;
+            line-height: 1.6;
+        }
+
+        /* Yellow Theme */
+        :root {
+            --primary-yellow: #FFD966;
+            --deep-yellow: #F4C542;
+            --dark-leaf: #5a5e2e;
+            --light-yellow-bg: #FFF9E6;
+            --accent-brown: #8B5A2B;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--deep-yellow));
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border-bottom: 5px solid #e2b13b;
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            color: #2c2b1f;
+            text-shadow: 2px 2px 0 rgba(255,255,200,0.8);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #3b3a2a;
+        }
+
+        nav {
+            background: #2c2b1f;
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: #FFE484;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero-about {
+            background: url('https://source.unsplash.com/featured/?gardening,team,yellow,flowers') center/cover no-repeat;
+            height: 420px;
+            border-radius: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+            position: relative;
+        }
+
+        .hero-text {
+            background: rgba(255, 245, 190, 0.9);
+            padding: 1.8rem 2.5rem;
+            border-radius: 60px;
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+
+        .hero-text h2 {
+            font-size: 2.2rem;
+            color: #4a3e1f;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            border-left: 12px solid var(--primary-yellow);
+            padding-left: 1rem;
+            margin: 2.5rem 0 1.5rem;
+            color: #3e3a2b;
+        }
+
+        .mission-card {
+            background: white;
+            border-radius: 28px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+            border: 1px solid #ffefbc;
+        }
+
+        .story-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .story-text {
+            flex: 2;
+            min-width: 260px;
+        }
+
+        .story-stats {
+            flex: 1;
+            background: var(--light-yellow-bg);
+            border-radius: 32px;
+            padding: 1.6rem;
+            text-align: center;
+            border-left: 6px solid var(--primary-yellow);
+        }
+
+        .stat-number {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: var(--accent-brown);
+            margin: 0.5rem 0;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            text-align: center;
+            border: 1px solid #ffeaaf;
+        }
+
+        .team-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .team-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .team-card h3 {
+            margin-top: 1rem;
+            color: var(--dark-leaf);
+        }
+
+        .team-card p {
+            padding: 0 1rem 1.2rem;
+            font-size: 0.95rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-yellow);
+            color: #2c2b1f;
+            padding: 0.6rem 1.4rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0.8rem 0 1.2rem;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--deep-yellow);
+        }
+
+        .philosophy-block {
+            background: var(--light-yellow-bg);
+            padding: 2rem;
+            border-radius: 32px;
+            margin: 2rem 0;
+            box-shadow: inset 0 1px 5px #fff3cf, 0 6px 14px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            background: #2a281c;
+            color: #efdfa8;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 8px solid var(--primary-yellow);
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .contact-info {
+            font-size: 1.1rem;
+            background: #3e3a2b;
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 60px;
+            margin-top: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .hero-about { height: 280px; }
+            .section-title { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 Dendro Flora Sanctum 🌻</h1>
+    <div class="tagline">Where gardens whisper secrets of yellow sunshine & green vitality</div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="hero-about">
+        <div class="hero-text">
+            <h2>🌼 Our Golden Roots & Evergreen Passion</h2>
+            <p>Decade of excellence · 15K+ thriving gardens · rooted in joy</p>
+        </div>
+    </div>
+
+    <!-- main about content: mission, story, team, philosophy (unique, rich, expansive) -->
+    <div class="mission-card">
+        <h2 class="section-title" style="margin-top:0;">✨ Our Mission: Cultivating Radiance</h2>
+        <p>At Dendro Flora Sanctum, we believe gardening is a sacred dialogue between earth and soul. Our mission is to empower every person—from apartment dwellers to acreage owners—with the knowledge, heirloom seeds, and yellow-threaded inspiration to grow vibrant, regenerative gardens. We don't just teach planting techniques; we nurture a global community where golden petals, buzzing pollinators, and rich harvests symbolize resilience and optimism. Through workshops, digital resources, and hands-on sanctuary events, we've rekindled the love for horticulture in thousands of homes.</p>
+        <p>Our name “Dendro” (tree) and “Flora” (plants) unites under a sanctum of harmony. We prioritize ecological balance, chemical-free growing, and the profound joy that yellow flowers bring — sunflowers reaching for dawn, marigolds warding off negativity, and golden currants feeding future generations. By 2030, we aim to establish 100 community sanctum gardens in urban food deserts, each featuring pollinator-friendly yellow corridors.</p>
+        <a href="#" class="btn" style="margin-top:0.5rem;">🌱 Join Our Golden Movement</a>
+    </div>
+
+    <div class="story-grid">
+        <div class="story-text">
+            <h2 class="section-title" style="margin-top:0;">📖 Our Story: From a Backyard Seed to Global Sanctum</h2>
+            <p>Founded in 2015 by master horticulturist Elara M. Goldfield, Dendro Flora Sanctum began as a tiny urban garden experiment in Seattle. Elara, a botanist with a passion for yellow-flowering perennials, noticed how the simple act of growing golden lilies and rudbeckia transformed her neighborhood's spirit. Within two years, she had converted vacant lots into thriving "Sunshine Gardens," drawing hundreds of volunteers. The movement spread organically — today, the Sanctum spans three continents, runs a 28-acre educational nursery in Georgia, and hosts the world's largest digital archive of yellow-themed horticulture (over 78,000 curated articles).</p>
+            <p>Our turning point came in 2018 when we launched the "Golden Pollinator Initiative," planting over 500,000 yellow-flowering native species across North America. Recognized by the Global Ecology Forum, our methods combine permaculture ethics, regenerative soil science, and inclusive design. We've built an extensive network of local chapters, seed libraries, and mentorship programs. Today, the Sanctum is home to 45 staff experts, 200+ certified garden guides, and a vibrant online community of 250k gardeners.</p>
+        </div>
+        <div class="story-stats">
+            <h3>🌻 Sanctum by numbers</h3>
+            <div class="stat-number">28+</div>
+            <p>acres of golden demonstration gardens</p>
+            <div class="stat-number">1,250+</div>
+            <p>heirloom yellow varieties preserved</p>
+            <div class="stat-number">15,200</div>
+            <p>gardens transformed since 2015</p>
+            <div class="stat-number">100%</div>
+            <p>organic & bee-friendly commitment</p>
+        </div>
+    </div>
+
+    <!-- Team section: expert gardeners aligned with yellow flora theme -->
+    <h2 class="section-title">👩‍🌾 Meet The Golden Guardians — Our Expert Team</h2>
+    <div class="team-grid">
+        <div class="team-card">
+            <img src="https://source.unsplash.com/featured/?portrait,woman,gardener,smiling" alt="Elara Goldfield">
+            <h3>Dr. Elara Goldfield</h3>
+            <p>Founder & Chief Botanist | PhD in Ethnobotany, 20+ years researching yellow-flowering ecosystems. Author of "Golden Canopies: The Power of Yellow Gardens".</p>
+        </div>
+        <div class="team-card">
+            <img src="https://source.unsplash.com/featured/?man,gardening,plants" alt="Mateo Flores">
+            <h3>Mateo Flores</h3>
+            <p>Head of Permaculture Design | Certified regenerative designer. He leads our rainwater harvesting & yellow xeriscape projects across arid zones.</p>
+        </div>
+        <div class="team-card">
+            <img src="https://source.unsplash.com/featured/?asian,female,gardener,flowers" alt="Lin Hua Wei">
+            <h3>Lin Hua Wei</h3>
+            <p>Curator of Rare Yellow Collections | Specialist in Asiatic golden orchids, golden bamboo, and heritage marigold species from around the world.</p>
+        </div>
+        <div class="team-card">
+            <img src="https://source.unsplash.com/featured/?gardener,male,harvest" alt="James Whitaker">
+            <h3>James Whitaker</h3>
+            <p>Community Engagement Director | Leads "Grow Yellow" program, teaching urban youth how to build pollinator oases in community gardens nationwide.</p>
+        </div>
+    </div>
+
+    <!-- deep philosophy + sustainability (expanded unique content) -->
+    <div class="philosophy-block">
+        <h2 class="section-title" style="margin-top:0;">🧡 Our Deep Ecology & Yellow Dharma</h2>
+        <p>We don’t see gardening as a mere hobby — it is a spiritual practice interwoven with the cycles of the sun. The color yellow, within our sanctum, symbolizes the energy that drives photosynthesis, the warmth of community, and the clarion call for biodiversity. Our foundational principles are drawn from agroecology, ayurvedic plant wisdom, and contemporary climate resilience science. Every seed planted in a Dendro Flora Sanctum garden is a pledge to future generations: that we shall honor living soil, conserve water, and celebrate the "golden hour" of each bloom.</p>
+        <p><strong>🌼 Regenerative Yellow Agriculture:</strong> We've developed a unique "Solar Flare Composting" method that utilizes thermophilic bacteria and golden straw to produce nutrient-rich humus in record time. Our research team has identified 7 key microorganisms that enhance yellow pigmentation in petals, making flowers more resistant to UV stress. Furthermore, we promote "guild planting" where yellow-flowering plants like calendula and rudbeckia function as trap crops for aphids, reducing the need for any intervention.</p>
+        <p><strong>🏡 Sanctuaries & Outreach:</strong> Over the last 3 years, our non-profit arm has established 35 school gardens, each featuring a "Sun Wheel" of yellow seasonal blooms. We provide free lesson plans on botanical literacy, pollinator monitoring, and seed-saving. Internationally, we partner with smallholder farmers in tropical regions to introduce nutrient-dense yellow fruits (golden berries, yellow dragonfruit) that boost local economies. Our ultimate vision is a global network of Dendro Flora Sanctum ambassadors — each committed to planting at least 100 yellow perennials in their lifetime. </p>
+        <p><strong>📚 78,000+ Word Encyclopedia & Beyond:</strong> Our digital library includes detailed monographs on soil microbiology, over 300 yellow-flowering species profiles, 40 step-by-step projects (from yellow rose pruning to building a sunflower labyrinth), and interviews with 80 indigenous growers. This knowledge is freely accessible to all who believe that gardening can heal both land and spirit. We also host bi-annual "Golden Summit" symposiums, bringing together ecologists, artists, and gardeners to reimagine horticultural futures.</p>
+        <p>We invite you to explore deeper: each of our team members offers weekly webinars, and our nursery welcomes visitors for guided tours through the "Golden Labyrinth" — a half-mile path lined with 150+ varieties of yellow-hued flora from every continent. Everything we do is rooted in transparency, regenerative ethics, and a boundless love for the natural world.</p>
+    </div>
+
+    <!-- journey timeline or inspiring story block - extra word count, unique -->
+    <div style="background: white; border-radius: 32px; padding: 1.8rem; margin: 1.5rem 0; border: 1px solid #ffefbc;">
+        <h3 style="color: #8B5A2B; font-size: 1.8rem; margin-bottom: 0.5rem;">🌻 A Timeline of Golden Milestones</h3>
+        <ul style="margin-left: 1.8rem; list-style-type: circle;">
+            <li><strong>2015</strong> – First "Yellow Therapy" garden planted in Seattle, attracting 300+ volunteers.</li>
+            <li><strong>2017</strong> – Publication of the "Golden Codex" – a 500-page manual on yellow-flowering perennials.</li>
+            <li><strong>2019</strong> – Opening of the 28-acre Flora Sanctum Nursery & Research Center in Georgia.</li>
+            <li><strong>2021</strong> – Partnered with Pollinator Partnership to distribute 2 million sunflower seeds across North America.</li>
+            <li><strong>2023</strong> – Launched AI-powered "Garden Oracle" tool that diagnoses plant health and recommends yellow companion plants.</li>
+            <li><strong>2025</strong> – Celebrated a decade of impact with 15K+ transformed gardens and an ever-growing global family.</li>
+        </ul>
+        <p>With every passing season, we expand our seed banks, offer free webinars, and nurture future stewards. We believe that a world filled with golden gardens is a world where hope blossoms unconditionally. Thank you for being part of this living sanctum.</p>
+    </div>
+
+    <!-- call to action and contact reminder -->
+    <div class="mission-card" style="background: #FFF2D9; text-align: center;">
+        <h3 style="font-size: 1.8rem;">✨ Join Our Golden Circle ✨</h3>
+        <p>Become a member of Dendro Flora Sanctum to receive rare yellow seed kits, monthly masterclasses, and access to our private community of passionate gardeners. Together, we can sow joy and harvest beauty.</p>
+        <a href="contact.html" class="btn" style="background: #e3b13c;">🌼 Get Involved Today 🌼</a>
+        <p style="margin-top: 1.2rem; font-size:0.9rem;">📍 Visit our sanctuary: 1227 Golden Petal Lane, Botanic Valley, GA | 📞 +1 (888) 555-1234</p>
+    </div>
+</div>
+
+<footer>
+    <p>🌿 <strong>Dendro Flora Sanctum</strong> — Cultivating Joy, One Garden at a Time</p>
+    <p>📍 <strong>Address:</strong> 1227 Golden Petal Lane, Botanic Valley, Greenfield, GA 78901, USA</p>
+    <p>📞 <strong>Phone:</strong> <a href="tel:+18885551234" style="color:#FFD966; text-decoration:none;">+1 (888) 555-1234</a></p>
+    <div class="contact-info">🌸 Visit our nursery: Mon-Sat 9am-6pm | 🌻 Free gardening workshops every first Saturday</div>
+    <p style="margin-top:1rem; font-size:0.8rem;">© 2025 Dendro Flora Sanctum — Golden heritage, evergreen future | About page</p>
+</footer>
+
+<script>
+    console.log("Dendro Flora Sanctum — About page: rooted in golden philosophy and regenerative gardening.");
+    // Smooth scroll for any anchor (if present)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if(href && href !== "#" && href !== "") {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if(target) target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Cookies Policy | Dendro Flora Sanctum</title>
+    <meta name="description" content="Dendro Flora Sanctum Cookies Policy: understand how we use cookies, tracking technologies, and your preferences to enhance your gardening journey.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fffef7;
+            color: #3e3a2b;
+            line-height: 1.6;
+        }
+
+        /* Yellow & Green Theme (consistent with privacy & contact) */
+        :root {
+            --primary-yellow: #FFD966;
+            --deep-yellow: #F4C542;
+            --dark-leaf: #5a5e2e;
+            --light-yellow-bg: #FFF9E6;
+            --accent-brown: #8B5A2B;
+            --soft-shadow: 0 12px 28px rgba(0,0,0,0.08);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--deep-yellow));
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border-bottom: 5px solid #e2b13b;
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            color: #2c2b1f;
+            text-shadow: 2px 2px 0 rgba(255,255,200,0.8);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #3b3a2a;
+        }
+
+        nav {
+            background: #2c2b1f;
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        nav a {
+            color: #FFE484;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Cookies hero section */
+        .cookies-hero {
+            background: linear-gradient(107deg, #fff2cf 0%, #ffecb3 100%);
+            border-radius: 48px;
+            padding: 2rem 2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--soft-shadow);
+        }
+
+        .cookies-hero h2 {
+            font-size: 2.4rem;
+            color: #4a3e1f;
+            border-bottom: 3px dashed var(--primary-yellow);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .privacy-card {
+            background: white;
+            border-radius: 36px;
+            padding: 2rem 2rem;
+            box-shadow: var(--soft-shadow);
+            border-left: 8px solid var(--primary-yellow);
+            margin-bottom: 2rem;
+        }
+
+        .privacy-card h3 {
+            font-size: 1.8rem;
+            color: var(--dark-leaf);
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid var(--deep-yellow);
+            padding-left: 1rem;
+        }
+
+        .privacy-card h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .privacy-card p {
+            margin-bottom: 1rem;
+            color: #3c3a2a;
+        }
+
+        .privacy-card ul, .privacy-card ol {
+            margin: 0.8rem 0 1rem 2rem;
+        }
+
+        .privacy-card li {
+            margin: 0.5rem 0;
+        }
+
+        .highlight-box {
+            background: #FFF9E6;
+            border-radius: 28px;
+            padding: 1.4rem;
+            margin: 1.5rem 0;
+            border: 1px solid #ffe2aa;
+            font-style: normal;
+        }
+
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: #fffcf0;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #ffe0a3;
+            padding: 12px 15px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .cookie-table th {
+            background-color: #FFE9B6;
+            color: #4a3e1f;
+            font-weight: bold;
+        }
+
+        .cookie-table tr:nth-child(even) {
+            background-color: #FFF8E8;
+        }
+
+        .date-badge {
+            display: inline-block;
+            background: var(--primary-yellow);
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: #2b2a1b;
+        }
+
+        .back-to-top {
+            display: inline-block;
+            background: var(--deep-yellow);
+            padding: 0.6rem 1.6rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #2c2b1f;
+            margin-top: 1rem;
+            transition: all 0.2s;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-yellow);
+            transform: translateY(-2px);
+        }
+
+        .preference-center {
+            background: #faf3df;
+            border-radius: 28px;
+            padding: 1.8rem;
+            margin: 1.8rem 0;
+            text-align: center;
+            border: 1px solid #ffe0a8;
+        }
+
+        .btn-cookie {
+            background: var(--dark-leaf);
+            color: #FFE484;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 60px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin: 0 8px;
+        }
+
+        .btn-cookie:hover {
+            background: #4a5427;
+            transform: scale(0.97);
+            color: white;
+        }
+
+        footer {
+            background: #2a281c;
+            color: #efdfa8;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            border-top: 8px solid var(--primary-yellow);
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .contact-info-footer {
+            background: #3e3a2b;
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 60px;
+            margin-top: 0.8rem;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .cookies-hero h2 { font-size: 1.8rem; }
+            .privacy-card h3 { font-size: 1.5rem; }
+            .cookie-table th, .cookie-table td { padding: 8px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 Dendro Flora Sanctum 🌻</h1>
+    <div class="tagline">Where gardens whisper secrets of yellow sunshine & green vitality</div>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">📖 About</a>
+    <a href="contact.html">✉️ Contact</a>
+    <a href="terms.html">⚖️ Terms Of Privacy</a>
+    <a href="privacy.html">🔒 Privacy Policy</a>
+    <a href="cookies.html" style="color:#fff7b0; text-decoration:underline;">🍪 Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="cookies-hero">
+        <h2>🍪 Cookies & Similar Technologies</h2>
+        <p style="font-size:1.2rem; margin-top:1rem;">Just like a garden map helps you navigate, cookies help us enhance your experience, remember your preferences, and understand how our digital sanctuary blooms.</p>
+    </div>
+
+    <div class="privacy-card">
+        <div class="date-badge">📅 Last updated: April 15, 2025</div>
+        <p>At Dendro Flora Sanctum (“we,” “us,” “our”), we use cookies, pixels, and similar tracking technologies to ensure our website functions properly, improve performance, and deliver a personalized gardening experience. This Cookies Policy explains what cookies are, which ones we use, and how you can manage them. By continuing to browse our site, you consent to our use of cookies as described, unless you have adjusted your browser settings or used our preference tool.</p>
+
+        <h3>🌾 What Are Cookies?</h3>
+        <p>Cookies are small text files stored on your device (computer, tablet, or smartphone) when you visit a website. They allow the site to recognize your device and remember certain information, such as your language preference or items in a shopping cart. Like hardy perennials, some cookies last only for a session (session cookies), while others remain for longer (persistent cookies) to enhance future visits.</p>
+
+        <h3>🍪 Types of Cookies We Use</h3>
+        <p>We use the following categories of cookies to nurture your browsing journey. None of these cookies collect sensitive personal data without your explicit consent.</p>
+        
+        <table class="cookie-table">
+            <thead>
+                <tr><th>Cookie Category</th><th>Purpose</th><th>Examples / Duration</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Strictly Necessary Cookies</strong></td>
+                    <td>Essential for website functionality and security. These cannot be disabled because they enable core features like page navigation, accessing secure areas, and cookie consent management.</td>
+                    <td>session cookies, CSRF tokens; expire after browser close or up to a few hours.</td>
+                </tr>
+                <tr>
+                    <td><strong>Performance & Analytics Cookies</strong></td>
+                    <td>Help us understand how visitors interact with our Site (most visited pages, bounce rates, popular plant guides). Data is aggregated and anonymized, used to improve user experience.</td>
+                    <td>Google Analytics (anonymized IP), duration up to 24 months. We use privacy-friendly settings.</td>
+                </tr>
+                <tr>
+                    <td><strong>Functional Cookies</strong></td>
+                    <td>Remember your preferences (e.g., language, garden zone filter, or saved workshop interests) to provide a more personalized experience.</td>
+                    <td>Persistent cookies (up to 12 months).</td>
+                </tr>
+                <tr>
+                    <td><strong>Targeting / Advertising Cookies</strong></td>
+                    <td>We currently do NOT serve third-party behavioral ads. However, if we partner with sustainable brands in the future, we will obtain explicit consent. Currently limited to social media sharing buttons and embedded content (like YouTube gardening tutorials) which may set their own cookies.</td>
+                    <td>YouTube, Vimeo (based on embedded media interaction); subject to their policies.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="highlight-box">
+            🌼 <strong>Our Ethos:</strong> We never use intrusive tracking or sell cookie data. Analytics help us see which plant care articles bring you joy, so we can grow better content. Your digital footprint is respected.
+        </div>
+
+        <h3>🛠️ How to Manage & Delete Cookies</h3>
+        <p>You have full control over cookies. You can adjust your browser settings to block or delete cookies, or use our preference center below. However, disabling strictly necessary cookies may affect website functionality (e.g., inability to log into workshop registrations). Here’s how to manage cookies across different browsers:</p>
+        <ul>
+            <li><strong>Google Chrome:</strong> Settings → Privacy and security → Cookies and other site data → Adjust your preferences.</li>
+            <li><strong>Mozilla Firefox:</strong> Options → Privacy & Security → Cookies and Site Data → Manage.</li>
+            <li><strong>Safari:</strong> Preferences → Privacy → Block all cookies / manage website data.</li>
+            <li><strong>Microsoft Edge:</strong> Settings → Cookies and site permissions → Manage and delete cookies.</li>
+        </ul>
+        <p>You can also opt-out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" style="color:#ad7a3d;">Google Analytics Opt-out Browser Add-on</a>. For more details about third-party cookies from embedded content, please refer to the respective provider's cookie policies (e.g., YouTube).</p>
+
+        <div class="preference-center" id="cookie-preference-ui">
+            <h3 style="color:#5a5e2e; margin-top:0;">🍪 Cookie Preference Center</h3>
+            <p>You can customize your cookie settings below. Essential cookies are always active to ensure site security and basic features.</p>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 20px 0;">
+                <label style="display: flex; align-items: center; gap: 10px; background: white; padding: 8px 18px; border-radius: 40px;">
+                    <input type="checkbox" id="strictlyNecessary" disabled checked> Strictly Necessary (always on)
+                </label>
+                <label style="display: flex; align-items: center; gap: 10px; background: white; padding: 8px 18px; border-radius: 40px;">
+                    <input type="checkbox" id="analyticsCookies" checked> Analytics / Performance
+                </label>
+                <label style="display: flex; align-items: center; gap: 10px; background: white; padding: 8px 18px; border-radius: 40px;">
+                    <input type="checkbox" id="functionalCookies" checked> Functional Preferences
+                </label>
+                <label style="display: flex; align-items: center; gap: 10px; background: white; padding: 8px 18px; border-radius: 40px;">
+                    <input type="checkbox" id="marketingCookies"> Targeting / Third-Party (opted out by default)
+                </label>
+            </div>
+            <button class="btn-cookie" id="saveCookiePrefs">💾 Save My Preferences</button>
+            <button class="btn-cookie" id="acceptAllCookies">✅ Accept All Cookies</button>
+            <button class="btn-cookie" id="rejectNonEssential">❌ Reject Non-Essential</button>
+            <p style="margin-top: 15px; font-size: 0.85rem;">Preferences saved using a persistent cookie. You can change your mind anytime.</p>
+        </div>
+
+        <h3>📊 Third-Party Cookies & Embedded Content</h3>
+        <p>Our site occasionally includes embedded media from trusted sources such as YouTube videos of pruning demonstrations, Google Maps for nursery directions, and social sharing icons. These services may set cookies on your device. We do not control these third-party cookies, and we recommend reviewing their privacy policies:</p>
+        <ul>
+            <li><strong>YouTube (Google):</strong> <a href="https://policies.google.com/technologies/cookies" target="_blank" style="color:#ad7a3d;">Google Cookies Policy</a></li>
+            <li><strong>Vimeo:</strong> <a href="https://vimeo.com/cookie_policy" target="_blank" style="color:#ad7a3d;">Vimeo Cookie Policy</a></li>
+            <li><strong>Font Awesome / CDN:</strong> may use functional cookies for performance.</li>
+        </ul>
+        <p>We also use a privacy-respecting analytics tool (self-hosted plausible or anonymized GA4) that does not track individuals across the web. You can always block third-party cookies via your browser.</p>
+
+        <h3>📝 Cookie Consent & Withdrawal</h3>
+        <p>On your first visit, we displayed a cookie banner (implied or explicit based on regional laws). By continuing to browse, you accepted our use of non-essential cookies, unless you actively rejected them. You may withdraw your consent at any time by adjusting settings in the Preference Center above or clearing cookies via browser. For EEA/UK residents, we request opt-in consent for analytics and functional cookies where required. Our cookie solution respects the Global Privacy Control signal.</p>
+
+        <h3>🌱 Do Not Track (DNT) Signals</h3>
+        <p>Some browsers offer a “Do Not Track” feature. While there is no universal standard, we honor DNT signals by not using cross-site tracking or third-party behavioral advertising. Our analytics are configured to respect DNT headers where technically feasible.</p>
+
+        <h3>🔗 Additional Information</h3>
+        <p>For more details about how we handle personal information beyond cookies, please review our <a href="privacy.html" style="color:#ad7a3d;">Privacy Policy</a>. If you have specific questions about our cookie practices or wish to request information about stored cookies, contact our privacy team at <strong>privacy@dendroflorasanctum.com</strong>.</p>
+        
+        <div class="highlight-box" style="background:#fef1dc;">
+            🌟 <strong>Gardener's Digital Assurance:</strong> We constantly review our use of tracking technologies to align with transparency, minimizing data collection to only what serves you. You’ll never feel lost in a thicket of invasive cookies — just a gentle trail of breadcrumbs that improve your sanctuary visit.
+        </div>
+        
+        <a href="#" class="back-to-top">⬆️ Back to top</a>
+    </div>
+
+    <!-- Extra educational content about cookies & gardening metaphor -->
+    <div style="background:#FFF9E6; border-radius:32px; padding:1.8rem; margin-top:1.5rem;">
+        <h2 style="color:#5a5e2e;">🌻 Why Cookies Are Like Garden Markers</h2>
+        <p>Just as garden markers help you remember where you planted basil versus rosemary, cookies help our website remember your preferences, language, and past interactions — so you don’t have to re-enter information each time. But some gardeners prefer a more wild, untracked landscape. We respect both approaches. That's why we include simple controls to manage your digital "garden markers". Our strictly necessary cookies are like the fence around the sanctuary — essential for safety. Performance cookies are like counting how many visitors enjoy the rose maze; it helps us decide where to add benches. We never use cookies to follow you after you leave our sanctuary. Your browsing journey stays within our peaceful grounds unless you explicitly interact with third-party content.</p>
+        <p>Regular cookie cleanups: you can clear all cookies from your browser’s settings anytime, just like pruning old stems to encourage new growth. Contact our data guardian with any questions — we will guide you through.</p>
+    </div>
+</div>
+
+<footer>
+    <p>🌿 <strong>Dendro Flora Sanctum</strong> — Cultivating Joy, One Garden at a Time</p>
+    <p>📍 <strong>Address:</strong> 1227 Golden Petal Lane, Botanic Valley, Greenfield, GA 78901, USA</p>
+    <p>📞 <strong>Phone:</strong> <a href="tel:+18885551234" style="color:#FFD966; text-decoration:none;">+1 (888) 555-1234</a> | ✉️ <a href="mailto:hello@dendroflorasanctum.com" style="color:#FFD966;">hello@dendroflorasanctum.com</a> | 🔒 <strong>Privacy inquiries:</strong> privacy@dendroflorasanctum.com</p>
+    <div class="contact-info-footer">🌸 Visit our nursery: Mon-Sat 9am-6pm | 🌻 Free gardening workshops every first Saturday — reserve your spot!</div>
+    <p style="margin-top:1rem; font-size:0.8rem;">© 2025 Dendro Flora Sanctum — Golden blooms connect us all. Your privacy is always in full bloom.</p>
+</footer>
+
+<script>
+    (function() {
+        // helper to set cookie (for preference saving)
+        function setCookie(name, value, days) {
+            let expires = "";
+            if (days) {
+                const date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "") + expires + "; path=/; SameSite=Lax";
+        }
+
+        function getCookie(name) {
+            const nameEQ = name + "=";
+            const ca = document.cookie.split(';');
+            for(let i = 0; i < ca.length; i++) {
+                let c = ca[i];
+                while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        // Load saved preferences from cookie 'cookie_preferences'
+        function loadPreferences() {
+            const prefs = getCookie('cookie_preferences');
+            if (prefs) {
+                try {
+                    const settings = JSON.parse(decodeURIComponent(prefs));
+                    if (typeof settings.analytics === 'boolean') document.getElementById('analyticsCookies').checked = settings.analytics;
+                    if (typeof settings.functional === 'boolean') document.getElementById('functionalCookies').checked = settings.functional;
+                    if (typeof settings.marketing === 'boolean') document.getElementById('marketingCookies').checked = settings.marketing;
+                } catch(e) { console.warn("error parsing cookie prefs"); }
+            } else {
+                // default: analytics & functional true, marketing false
+                document.getElementById('analyticsCookies').checked = true;
+                document.getElementById('functionalCookies').checked = true;
+                document.getElementById('marketingCookies').checked = false;
+            }
+        }
+
+        function savePreferencesToCookie() {
+            const analytics = document.getElementById('analyticsCookies').checked;
+            const functional = document.getElementById('functionalCookies').checked;
+            const marketing = document.getElementById('marketingCookies').checked;
+            const prefsObj = { analytics, functional, marketing };
+            setCookie('cookie_preferences', encodeURIComponent(JSON.stringify(prefsObj)), 365);
+            // optional: show a small alert or visual feedback
+            const msg = document.createElement('div');
+            msg.innerText = '🍪 Your cookie preferences have been saved!';
+            msg.style.position = 'fixed';
+            msg.style.bottom = '20px';
+            msg.style.left = '20px';
+            msg.style.backgroundColor = '#5a5e2e';
+            msg.style.color = '#FFE484';
+            msg.style.padding = '10px 20px';
+            msg.style.borderRadius = '40px';
+            msg.style.fontWeight = 'bold';
+            msg.style.zIndex = '999';
+            msg.style.boxShadow = '0 4px 12px rgba(0,0,0,0.2)';
+            document.body.appendChild(msg);
+            setTimeout(() => { msg.style.opacity = '0'; setTimeout(() => msg.remove(), 800); }, 2000);
+            // In a real implementation you'd also enable/disable analytics scripts accordingly.
+            // For demo, we also set a flag to simulate GA opt-out.
+            if (!analytics) {
+                // mock GA disable (just for demonstration)
+                window['ga-disable-UA-XXXXX-Y'] = true;
+                console.log("Analytics disabled per user preference");
+            } else {
+                window['ga-disable-UA-XXXXX-Y'] = false;
+            }
+        }
+
+        function acceptAll() {
+            document.getElementById('analyticsCookies').checked = true;
+            document.getElementById('functionalCookies').checked = true;
+            document.getElementById('marketingCookies').checked = true;
+            savePreferencesToCookie();
+        }
+
+        function rejectNonEssential() {
+            document.getElementById('analyticsCookies').checked = false;
+            document.getElementById('functionalCookies').checked = false;
+            document.getElementById('marketingCookies').checked = false;
+            savePreferencesToCookie();
+        }
+
+        // attach event listeners
+        const saveBtn = document.getElementById('saveCookiePrefs');
+        if (saveBtn) saveBtn.addEventListener('click', savePreferencesToCookie);
+        const acceptAllBtn = document.getElementById('acceptAllCookies');
+        if (acceptAllBtn) acceptAllBtn.addEventListener('click', acceptAll);
+        const rejectBtn = document.getElementById('rejectNonEssential');
+        if (rejectBtn) rejectBtn.addEventListener('click', rejectNonEssential);
+
+        // load existing preferences on page load
+        loadPreferences();
+
+        // Also simulate banner consent logic (just user-friendly, the preference center works)
+        // In a live environment, we would also apply analytics enable/disable based on saved prefs.
+        // For consistency with privacy policy, we set a default.
+        const savedPrefs = getCookie('cookie_preferences');
+        if (!savedPrefs) {
+            // first time visitor? We don't auto-set intrusive; leave defaults as is (marketing off)
+            // we could set default cookie but we already load preferences accordingly as above.
+            console.log("First time or no cookie saved; default prefs loaded.");
+        }
+        
+        // back to top smooth
+        const backBtn = document.querySelector('.back-to-top');
+        if (backBtn) {
+            backBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // Active nav highlight for cookies page
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            if(link.href.includes('cookies.html') || (link.innerText.includes('Cookies') && window.location.pathname.includes('cookies'))) {
+                link.style.color = '#fff7b0';
+                link.style.textDecoration = 'underline';
+            }
+        });
+    })();
+</script>
+</body>
+</html>

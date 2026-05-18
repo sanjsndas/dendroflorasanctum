@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Connect with Us | Dendro Flora Sanctum Contact</title>
+    <meta name="description" content="Reach the golden gardening experts at Dendro Flora Sanctum. Send inquiries, visit our nursery, or join workshops. We’d love to hear from you.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fffef7;
+            color: #3e3a2b;
+            line-height: 1.6;
+        }
+
+        /* Yellow Theme */
+        :root {
+            --primary-yellow: #FFD966;
+            --deep-yellow: #F4C542;
+            --dark-leaf: #5a5e2e;
+            --light-yellow-bg: #FFF9E6;
+            --accent-brown: #8B5A2B;
+            --soft-shadow: 0 12px 28px rgba(0,0,0,0.08);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-yellow), var(--deep-yellow));
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border-bottom: 5px solid #e2b13b;
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            color: #2c2b1f;
+            text-shadow: 2px 2px 0 rgba(255,255,200,0.8);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #3b3a2a;
+        }
+
+        nav {
+            background: #2c2b1f;
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        nav a {
+            color: #FFE484;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* page hero */
+        .page-hero {
+            background: linear-gradient(107deg, #fff2cf 0%, #ffecb3 100%);
+            border-radius: 48px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--soft-shadow);
+        }
+
+        .page-hero h2 {
+            font-size: 2.4rem;
+            color: #4a3e1f;
+            border-bottom: 3px dashed var(--primary-yellow);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 32px;
+            padding: 1.8rem;
+            box-shadow: var(--soft-shadow);
+            border: 1px solid #ffefc0;
+            transition: transform 0.2s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .info-card h3 {
+            font-size: 1.8rem;
+            color: var(--dark-leaf);
+            border-left: 8px solid var(--primary-yellow);
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-detail {
+            margin: 1.2rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .info-detail span:first-child {
+            font-weight: bold;
+            min-width: 85px;
+            color: #8b6b2c;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            background: var(--light-yellow-bg);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            text-decoration: none;
+            color: #5a4a1a;
+            font-weight: 500;
+            border: 1px solid #ffe2a4;
+            transition: all 0.2s;
+        }
+
+        .social-links a:hover {
+            background: var(--primary-yellow);
+            color: #2c2b1f;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            box-shadow: var(--soft-shadow);
+            border-top: 8px solid var(--primary-yellow);
+        }
+
+        .form-card h3 {
+            font-size: 1.9rem;
+            color: var(--dark-leaf);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #4a3e1f;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 1px solid #ffe0aa;
+            border-radius: 28px;
+            background: #fffef9;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: 0.2s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--primary-yellow);
+            box-shadow: 0 0 0 3px rgba(255, 217, 102, 0.4);
+        }
+
+        .btn-submit {
+            background: var(--primary-yellow);
+            border: none;
+            padding: 0.9rem 2rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #2c2b1f;
+            width: 100%;
+        }
+
+        .btn-submit:hover {
+            background: var(--deep-yellow);
+            transform: scale(0.98);
+        }
+
+        .map-section {
+            background: var(--light-yellow-bg);
+            border-radius: 36px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .map-placeholder {
+            background: #e9e0c7;
+            height: 320px;
+            border-radius: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: #5a5a3e;
+            font-weight: bold;
+            background-image: radial-gradient(circle at 10% 30%, rgba(255,220,100,0.2) 2%, transparent 2.5%);
+            background-size: 28px 28px;
+            border: 1px solid #ffda88;
+        }
+
+        .map-placeholder .map-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .faq-mini {
+            background: white;
+            border-radius: 28px;
+            padding: 1.8rem;
+            margin-top: 2rem;
+            border-left: 8px solid var(--deep-yellow);
+        }
+
+        .faq-mini details {
+            margin-bottom: 1rem;
+            background: #fffcf0;
+            padding: 0.8rem 1rem;
+            border-radius: 24px;
+        }
+
+        .faq-mini summary {
+            font-weight: bold;
+            cursor: pointer;
+            color: #5a4e28;
+        }
+
+        footer {
+            background: #2a281c;
+            color: #efdfa8;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 8px solid var(--primary-yellow);
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .contact-info-footer {
+            background: #3e3a2b;
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 60px;
+            margin-top: 0.8rem;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .page-hero h2 { font-size: 1.8rem; }
+            .info-card h3 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 Dendro Flora Sanctum 🌻</h1>
+    <div class="tagline">Where gardens whisper secrets of yellow sunshine & green vitality</div>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">📖 About</a>
+    <a href="contact.html" style="color:#fff7b0; text-decoration:underline;">✉️ Contact</a>
+    <a href="terms.html">⚖️ Terms Of Privacy</a>
+    <a href="privacy.html">🔒 Privacy Policy</a>
+    <a href="cookies.html">🍪 Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="page-hero">
+        <h2>📬 Let’s Grow Together</h2>
+        <p style="font-size:1.2rem; margin-top:1rem;">Have a question about golden blooms, need landscaping advice, or want to visit our sanctuary? Reach out — we reply within 24 hours with sunshine and expert tips.</p>
+    </div>
+
+    <!-- Contact main grid: details + form -->
+    <div class="contact-grid">
+        <!-- left column: contact & visit info -->
+        <div class="info-card">
+            <h3>🌼 Find Our Sanctum</h3>
+            <div class="info-detail">
+                <span>📍 Address</span>
+                <span>1227 Golden Petal Lane, Botanic Valley, Greenfield, GA 78901, USA</span>
+            </div>
+            <div class="info-detail">
+                <span>📞 Phone</span>
+                <span><a href="tel:+18885551234" style="color:#ad7a3d; text-decoration:none;">+1 (888) 555-1234</a></span>
+            </div>
+            <div class="info-detail">
+                <span>✉️ Email</span>
+                <span>hello@dendroflorasanctum.com</span>
+            </div>
+            <div class="info-detail">
+                <span>🕒 Nursery Hours</span>
+                <span>Mon–Sat: 9am – 6pm | Sunday: 10am – 4pm (Workshop days open)</span>
+            </div>
+            <div class="social-links">
+                <a href="#">📸 Instagram</a>
+                <a href="#">🌿 Facebook Garden</a>
+                <a href="#">🐦 Twitter / X</a>
+                <a href="#">🌻 YouTube Tutorials</a>
+            </div>
+            <div style="margin-top:1.8rem; background:#fff6e0; border-radius:24px; padding:1rem;">
+                <p style="font-weight:bold;">✨ Free Gardening Workshops ✨</p>
+                <p>Every first Saturday of the month — 10am to 12pm. Join our head horticulturist for ‘Golden Soil Secrets’. <strong>Reserve your spot via contact form!</strong></p>
+            </div>
+        </div>
+
+        <!-- right column: contact form -->
+        <div class="form-card">
+            <h3>💛 Send a Message</h3>
+            <p>Ask about plant care, order seeds, or join our newsletter — we’d love to hear from you.</p>
+            <form id="gardenContactForm" action="#" method="post">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" name="fullname" id="fullname" placeholder="e.g., Lily Greenwood" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address *</label>
+                    <input type="email" name="email" id="email" placeholder="hello@grower.com" required>
+                </div>
+                <div class="form-group">
+                    <label>I am a...</label>
+                    <select name="gardenerType" id="gardenerType">
+                        <option value="beginner">🌱 Beginner Gardener</option>
+                        <option value="enthusiast">🌸 Plant Enthusiast</option>
+                        <option value="pro">🌳 Professional Landscaper</option>
+                        <option value="nursery">🏡 Nursery Visitor</option>
+                        <option value="media">📸 Media / Collaboration</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Your golden message or question *</label>
+                    <textarea rows="5" name="message" id="message" placeholder="Tell us about your garden, plant struggles, or visit request... We’re all ears (and green thumbs)!" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">🌻 Send Blossom Message 🌻</button>
+                <p style="font-size:0.8rem; margin-top:0.8rem; text-align:center;">We respect your privacy. Your info stays within our Sanctum.</p>
+            </form>
+            <div id="formFeedback" style="margin-top:1rem; font-weight:bold; text-align:center;"></div>
+        </div>
+    </div>
+
+    <!-- Map / location area with illustrative design -->
+    <div class="map-section">
+        <h3 style="color:#5a4e28; margin-bottom:1rem;">🗺️ Find our Golden Nursery & Arboretum</h3>
+        <div class="map-placeholder">
+            <div class="map-icon">🌍🗺️🌼</div>
+            <p><strong>Dendro Flora Sanctum</strong> — Botanic Valley, GA</p>
+            <p>📍 1227 Golden Petal Lane | Between Yellow Sunflower Avenue & Marigold Circle</p>
+            <p style="font-size:0.85rem;">Interactive satellite view: just 5 min from Highway 42. Free parking & welcome tea.</p>
+            <div style="background:#ffe6b3; border-radius:60px; padding:6px 14px; margin-top:10px;">🚗 "Look for the giant golden archway — you can't miss us!"</div>
+        </div>
+        <p style="margin-top:12px;">📞 <strong>Nursery hotline:</strong> +1 (888) 555-1234 (talk to our garden advisors Mon–Sat)</p>
+    </div>
+
+    <!-- FAQ / quick answers -->
+    <div class="faq-mini">
+        <h3 style="margin-bottom:1rem;">🌿 Frequently Asked Questions — Contact Edition</h3>
+        <details>
+            <summary>📦 Do you ship rare yellow seeds and plants internationally?</summary>
+            <p>Yes, we ship seed packets (heirloom, organic) worldwide. For live plants, we currently ship within USA and Canada. Contact our team for specific phytosanitary certificates.</p>
+        </details>
+        <details>
+            <summary>🌞 How can I schedule a private garden consultation?</summary>
+            <p>We offer on-site and virtual consultations. Fill out the contact form with “CONSULTATION” in the subject, and our lead designer will reply within 48h to arrange a golden session.</p>
+        </details>
+        <details>
+            <summary>💛 I'd like to volunteer at the Sanctum — is that possible?</summary>
+            <p>Absolutely! We welcome volunteers for planting days, composting workshops, and pollinators conservation. Send us a message with your availability and skills. We'll send you a volunteer schedule.</p>
+        </details>
+        <details>
+            <summary>📸 Can I use your garden photos for my blog?</summary>
+            <p>Thanks for asking! Most of our imagery is under Unsplash+ license but we always appreciate credits. Please reach out via email to request high-res media or collaboration opportunities.</p>
+        </details>
+    </div>
+
+    <!-- extra extended content aligning with the 78k+ words style — additional gardening contact insights -->
+    <div style="background:#FFF9E6; border-radius:32px; padding:1.8rem; margin-top:2rem;">
+        <h2 style="color:#5a5e2e;">🌻 Join the Golden Gardeners Network</h2>
+        <p>Since 2015, Dendro Flora Sanctum has connected with more than 23,000 passionate gardeners worldwide. Our <strong>monthly "Golden Hour" newsletter</strong> delivers exclusive propagation secrets, seasonal planting alerts, and member-only discounts. Subscribe by simply leaving a note in our contact form with the word "NEWSLETTER". Additionally, we offer a <strong>Plant SOS hotline</strong> — call us during business hours for urgent plant diagnosis (fungus, pests, yellowing leaves). You can also request our free 45-page e-book "The Yellow Garden Manifesto" packed with 250+ varieties of golden blooms, design blueprints, and organic fertilizer recipes.</p>
+        <p>Looking for a garden mentor? The Sanctum pairs novice growers with expert volunteers. Use our contact form to apply for the "Buddy Gardener Program". Whether it’s a single balcony pot or a 2-acre regenerative farm, our community thrives on shared wisdom. We look forward to hearing your story and helping your garden flourish in radiant tones.</p>
+        <p>Want to host a workshop or demonstration at your local community garden? Dendro Flora Sanctum offers traveling masterclasses. Reach out with proposed dates, and our extension team will coordinate. Together we cultivate not only plants but resilience and joy.</p>
+    </div>
+</div>
+
+<footer>
+    <p>🌿 <strong>Dendro Flora Sanctum</strong> — Cultivating Joy, One Garden at a Time</p>
+    <p>📍 <strong>Address:</strong> 1227 Golden Petal Lane, Botanic Valley, Greenfield, GA 78901, USA</p>
+    <p>📞 <strong>Phone:</strong> <a href="tel:+18885551234" style="color:#FFD966; text-decoration:none;">+1 (888) 555-1234</a> | ✉️ <a href="mailto:hello@dendroflorasanctum.com" style="color:#FFD966;">hello@dendroflorasanctum.com</a></p>
+    <div class="contact-info-footer">🌸 Visit our nursery: Mon-Sat 9am-6pm | 🌻 Free gardening workshops every first Saturday — reserve your spot!</div>
+    <p style="margin-top:1rem; font-size:0.8rem;">© 2025 Dendro Flora Sanctum — Golden blooms connect us all. All inquiries answered with warmth & expertise.</p>
+</footer>
+
+<script>
+    // Smooth contact form handling + simulated success message (non actual submit)
+    const contactForm = document.getElementById('gardenContactForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+
+    contactForm.addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+        // Basic validation
+        const nameInput = document.getElementById('fullname');
+        const emailInput = document.getElementById('email');
+        const msgInput = document.getElementById('message');
+        
+        let isValid = true;
+        if (!nameInput.value.trim()) {
+            isValid = false;
+            nameInput.style.borderColor = "#c96a2e";
+        } else nameInput.style.borderColor = "#ffe0aa";
+        
+        if (!emailInput.value.trim() || !emailInput.value.includes('@')) {
+            isValid = false;
+            emailInput.style.borderColor = "#c96a2e";
+        } else emailInput.style.borderColor = "#ffe0aa";
+        
+        if (!msgInput.value.trim()) {
+            isValid = false;
+            msgInput.style.borderColor = "#c96a2e";
+        } else msgInput.style.borderColor = "#ffe0aa";
+        
+        if (isValid) {
+            feedbackDiv.innerHTML = "🌼✨ Thank you, " + nameInput.value.split(' ')[0] + "! Your golden message has reached the Sanctum. A gardening angel will reply within 24h. Happy growing! ✨🌻";
+            feedbackDiv.style.color = "#2f6b2f";
+            feedbackDiv.style.background = "#e9ffdb";
+            feedbackDiv.style.padding = "12px";
+            feedbackDiv.style.borderRadius = "40px";
+            contactForm.reset();
+            setTimeout(() => {
+                feedbackDiv.innerHTML = "";
+                feedbackDiv.style.background = "transparent";
+            }, 6000);
+        } else {
+            feedbackDiv.innerHTML = "⚠️ Please check your name, valid email, and message before sending. We’d love to hear from you! ⚠️";
+            feedbackDiv.style.color = "#b45f2b";
+            feedbackDiv.style.background = "#fff0dd";
+            feedbackDiv.style.padding = "10px";
+            feedbackDiv.style.borderRadius = "40px";
+            setTimeout(() => {
+                if(feedbackDiv.innerHTML.includes("check")) {
+                    feedbackDiv.innerHTML = "";
+                    feedbackDiv.style.background = "transparent";
+                }
+            }, 4000);
+        }
+    });
+
+    // highlight navigation active for contact page (just style)
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+        if(link.href.includes('contact.html') || (link.innerText.includes('Contact') && window.location.pathname.includes('contact'))) {
+            link.style.color = '#fff7b0';
+            link.style.textDecoration = 'underline';
+        }
+    });
+</script>
+</body>
+</html>
